@@ -1,0 +1,32 @@
+# Local projects, source media and renders
+input/
+output/
+tools/
+*.local.*
+*.mp4
+*.mkv
+*.mov
+*.webm
+*.wav
+*.mp3
+*.m4a
+*.aac
+*.srt
+*.jpg
+*.jpeg
+*.png
+*.webp
+
+# Credentials and machine-specific files
+.env
+.env.*
+*.pem
+*.key
+credentials*.json
+client_secret*.json
+token*.json
+.venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db
