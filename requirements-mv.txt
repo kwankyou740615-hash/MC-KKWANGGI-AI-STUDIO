@@ -1,0 +1,7 @@
+librosa>=0.11,<1
+faster-whisper>=1.1,<2
+google-genai>=1.50,<3
+google-auth-oauthlib>=1.2,<2
+google-api-python-client>=2.150,<3
+keyring>=25,<27
+argon2-cffi>=23,<26
